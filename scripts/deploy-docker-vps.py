@@ -10,6 +10,8 @@ except Exception:
 
 import paramiko
 
+import utils.transport
+import utils.session
 VPS_HOST = "145.223.118.9"
 VPS_USER = "root"
 VPS_PASS = "3)'qklBH#Dtv'xY2"
