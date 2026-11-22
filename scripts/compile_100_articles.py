@@ -22,6 +22,8 @@ import data_performance_10
 import data_carnitine_8
 import data_guides_8
 
+import utils.transport
+import utils.session
 def generate_id(prefix="seed_art_"):
     return prefix + uuid.uuid4().hex[:16]
 
